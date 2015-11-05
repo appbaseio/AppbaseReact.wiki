@@ -1,10 +1,10 @@
 ## Spec for **AppbaseReact**
 
-this.**bindDocument(**``Stream.Readable`` function() {}, react_var**)**  
+this.**bindObject(**``Stream.Readable`` function() {}, react_var**)**  
 
 > The first argument is a function that returns a ``Stream.Readable`` object. The resulting stream object is bound to this.state[react_var].
 
-this.**bindSearchStream(**``Stream.Readable`` function() {}, react_arr**)**  
+this.**bindArray(**``Stream.Readable`` function() {}, react_arr**)**  
 
 > The first argument is a function that returns a ``Stream.Readable`` object which contains an array. The resulting stream object array is bound to this.state[react_arr].
 
